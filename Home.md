@@ -1,1 +1,3 @@
-Welcome to the stereoio wiki!
+This is really just a "when I have free time" project. I have an old stereo that was dying so I gutted in and am going to stick a raspberry pi running Volumio2 in there. Mainly I want to recreate the radio feel, with a real dial and frequency selector, so that when you spin the dial you have to land on the actual station you want to listen to, not just "turn right = next | turn left = previous". Similarly, I want the volume to be set based on the actual position of the volume knob, not just volume up or down. This seems to suggest that I will need to use an ADC and a couple of pots.
+
+I'm going to be coding this all up in node if I can, since Volumio2 is written in node. Also just an opportunity to learn a new language.  
